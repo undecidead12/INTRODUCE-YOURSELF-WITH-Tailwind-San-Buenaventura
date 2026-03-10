@@ -1,0 +1,243 @@
+<!doctype html> 
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me – Passions & Dreams</title>
+  
+  <!-- Tailwind CSS v4 Play CDN (official) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#4f46e5',      // indigo-600
+            primarydark: '#4338ca',  // indigo-700
+            accent: '#ec4899',       // pink-500
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+
+    <!-- i keep the comments cus its confusing -->
+  <!-- ================= NAVBAR ================= -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <!-- Logo / Nickname -->
+        <div class="text-xl font-bold text-primary">
+          Sean
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-10">
+          <a href="#home" class="text-gray-700 hover:text-primary transition">Home</a>
+          <a href="#passions" class="text-gray-700 hover:text-primary transition">Passions</a>
+          <a href="#music" class="text-gray-700 hover:text-primary transition">Music</a>
+          <a href="#dreams" class="text-gray-700 hover:text-primary transition">Dream Places</a>
+          <a href="#goals" class="text-gray-700 hover:text-primary transition">Goals</a>
+          <a href="#bucket" class="text-gray-700 hover:text-primary transition">Bucket List</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <div class="px-2 pt-2 pb-3 space-y-1">
+        <a href="#home" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md">Home</a>
+        <a href="#passions" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md">Passions</a>
+        <a href="#music" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md">Music</a>
+        <a href="#dreams" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md">Dream Places</a>
+        <a href="#goals" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md">Goals</a>
+        <a href="#bucket" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md">Bucket List</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO / HOME ================= -->
+  <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-50 via-white to-pink-50 pt-16">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6">
+        Hey, I'm Sean
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-700 mb-10 max-w-3xl mx-auto">
+        Someone who loves creating things, listening to music that hits the soul, dreaming about faraway places, and chasing goals that scare me a little.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#passions" class="px-8 py-4 bg-primary text-white font-semibold rounded-full hover:bg-primarydark transition shadow-lg">
+          Discover what drives me →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PASSIONS ================= -->
+  <section id="passions" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900">My Passions</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="bg-indigo-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <h3 class="text-2xl font-semibold mb-4 text-primary">Coding & Building</h3>
+          <p class="text-gray-700">Turning ideas into real apps/websites is my favorite kind of magic. I love solving problems and seeing something work for the first time.</p>
+        </div>
+        <div class="bg-pink-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <h3 class="text-2xl font-semibold mb-4 text-accent">Photography</h3>
+          <p class="text-gray-700">Capturing moments — sunsets, city lights, random street scenes. It makes me slow down and really see the world.</p>
+        </div>
+        <div class="bg-teal-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <h3 class="text-2xl font-semibold mb-4 text-teal-600">Gaming & Stories</h3>
+          <p class="text-gray-700">Deep single-player games with great narratives are my escape. I love worlds that make me feel something.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MUSIC ================= -->
+  <section id="music" class="py-20 bg-gray-50">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12 text-gray-900">Favorite Music Vibes</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold mb-3">Lo-fi / Chillhop</h3>
+          <p class="text-gray-600">Perfect for late-night coding or just relaxing.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold mb-3">Hip-Hop and Rock</h3>
+          <p class="text-gray-600">Songs that feels like Exploding and wanna conquer the world.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold mb-3">Trap Music</h3>
+          <p class="text-gray-600">pure mood booster.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow">
+          <h3 class="text-xl font-semibold mb-3">Instrumental / OSTs</h3>
+          <p class="text-gray-600">Game & anime soundtracks that tell stories without words.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DREAM PLACES ================= -->
+  <section id="dreams" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900">Dream Places to Live</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="overflow-hidden rounded-2xl shadow-lg">
+          <div class="h-64 bg-gradient-to-br from-blue-400 to-indigo-600 flex items-center justify-center text-white text-2xl font-bold">
+            Japan (Tokyo / Kyoto)
+          </div>
+          <div class="p-6">
+            <p class="text-gray-700">Clean streets, amazing food, seasons that feel alive, and a perfect mix of future + tradition (Mostly due to Anime).</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-2xl shadow-lg">
+          <div class="h-64 bg-gradient-to-br from-teal-400 to-cyan-600 flex items-center justify-center text-white text-2xl font-bold">
+            Germany
+          </div>
+          <div class="p-6">
+            <p class="text-gray-700">i want to go there because of history to see the bunker of mister mustache 😏.</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-2xl shadow-lg">
+          <div class="h-64 bg-gradient-to-br from-rose-400 to-pink-600 flex items-center justify-center text-white text-2xl font-bold">
+            Rome (Italy)
+          </div>
+          <div class="p-6">
+            <p class="text-gray-700">I want to explore the one of the biggest empire in Europe 👌.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GOALS ================= -->
+  <section id="goals" class="py-20 bg-gradient-to-br from-indigo-50 to-pink-50">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12 text-gray-900">Goals & Aspirations</h2>
+      <div class="grid md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+        <div class="bg-white p-8 rounded-2xl shadow-md">
+          <h3 class="text-2xl font-bold mb-4 text-primary">Build something people actually use</h3>
+          <p class="text-gray-700">Create an app or website that solves a real problem for at least 1,000 people.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md">
+          <h3 class="text-2xl font-bold mb-4 text-accent">Travel solo for 30+ days</h3>
+          <p class="text-gray-700">Visit at least 3 countries on my own, experience life outside my comfort zone.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md">
+          <h3 class="text-2xl font-bold mb-4 text-teal-600">Reach financial independence</h3>
+          <p class="text-gray-700">Build passive income streams so I can work on passion projects full-time.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md">
+          <h3 class="text-2xl font-bold mb-4 text-purple-600">Keep learning forever</h3>
+          <p class="text-gray-700">Master new skills every year — code, design, languages, music production, whatever excites me.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BUCKET LIST ================= -->
+  <section id="bucket" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12">Bucket List Highlights</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-800 p-8 rounded-2xl">
+          <h3 class="text-2xl font-bold mb-4 text-accent">See the Northern Lights</h3>
+          <p>Iceland or Norway — in person, no screen.</p>
+        </div>
+        <div class="bg-gray-800 p-8 rounded-2xl">
+          <h3 class="text-2xl font-bold mb-4 text-indigo-400">Live abroad for 6+ months</h3>
+          <p>Work remotely from another country and really immerse myself.</p>
+        </div>
+        <div class="bg-gray-800 p-8 rounded-2xl">
+          <h3 class="text-2xl font-bold mb-4 text-teal-400">Release my own music track</h3>
+          <p>Even if only 100 people hear it — something I made from scratch.</p>
+        </div>
+        <div class="bg-gray-800 p-8 rounded-2xl">
+          <h3 class="text-2xl font-bold mb-4 text-pink-400">Attend a major music festival</h3>
+          <p>Headphones off, crowd on, full energy.</p>
+        </div>
+        <div class="bg-gray-800 p-8 rounded-2xl">
+          <h3 class="text-2xl font-bold mb-4 text-purple-400">Learn Japanese to conversational level</h3>
+          <p>Enough to travel and talk to people without English.</p>
+        </div>
+        <div class="bg-gray-800 p-8 rounded-2xl">
+          <h3 class="text-2xl font-bold mb-4 text-cyan-400">Build a full indie game</h3>
+          <p>Small scope, but finished and playable by others.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <p class="mb-4">Made with curiosity and Tailwind CSS • 2026</p>
+      <p class="text-sm">This is who I am today — always changing, always learning.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile menu toggle script -->
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
